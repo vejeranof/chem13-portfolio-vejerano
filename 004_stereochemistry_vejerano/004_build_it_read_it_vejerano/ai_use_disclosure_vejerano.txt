@@ -1,0 +1,19 @@
+AI USE DISCLOSURE
+
+Name: Fiona C. Vejerano
+Program and Year: BS ChE - 2B
+Subject: Chem 13 - Organic Chemistry (Lecture)
+
+I. AI Tool Used
+Claude (claude.ai)
+
+II. Purpose of Usage
+- AI was used to:
+        - Clarify challenging chemistry concepts;
+        - Locate reference sources to build understanding; and
+        - Assist with interpreting and writing complex sections of the analysis when needed.
+- AI was NOT used to create, design, format, or generate the final report or PDF file itself.
+
+III. Basis of the Content
+- Core concepts, data, and analysis were derived from course materials, primary sources, and the author's own work.
+- Where additional understanding or interpretation support was needed, AI-assisted explanations and external sources were verified by the author before inclusion.
